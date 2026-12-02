@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="엪모북 계정 및 데이터 삭제 요청">
+  <title>계정 및 데이터 삭제 · 엪모북</title>
+  <link rel="stylesheet" href="/legal/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/">엪모북</a><nav class="topnav"><a href="/privacy">개인정보</a><a href="/support">문의</a></nav></header>
+    <p class="eyebrow">ACCOUNT DELETION</p>
+    <h1>계정 및 데이터 삭제</h1>
+    <p class="lead">엪모북 계정과 계정에 연결된 데이터를 삭제할 수 있습니다.</p>
+
+    <div class="notice"><strong>앱을 사용할 수 있다면</strong><br>내 정보 → 계정 삭제에서 즉시 삭제할 수 있습니다.</div>
+    <div class="danger-notice notice"><strong>삭제되는 데이터</strong><br>계정·로그인 식별 정보, 게시글·댓글·후기·반응, 북마크·관심 선수, 투표, 저장 스쿼드가 함께 삭제되며 복구할 수 없습니다.</div>
+
+    <section class="card">
+      <h2>웹에서 삭제 요청</h2>
+      <p class="muted">타인의 계정이 삭제되지 않도록 접수 후 로그인 계정의 소유 여부를 확인합니다. 처리 결과는 입력한 이메일로 안내합니다.</p>
+      <form class="form" data-public-request-form>
+        <input type="hidden" name="requestType" value="ACCOUNT_DELETION">
+        <div class="field">
+          <label for="provider">로그인 방식</label>
+          <select id="provider" name="provider" required>
+            <option value="">선택</option><option value="GOOGLE">Google</option><option value="LEGACY">기존 테스트 계정</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="accountIdentifier">계정 식별 정보</label>
+          <input id="accountIdentifier" name="accountIdentifier" maxlength="255" autocomplete="username" placeholder="로그인 이메일 또는 엪모북 닉네임" required>
+          <small>로그인 이메일이 제공되지 않은 계정은 엪모북 닉네임을 입력해주세요.</small>
+        </div>
+        <div class="field">
+          <label for="contactEmail">연락받을 이메일</label>
+          <input id="contactEmail" name="contactEmail" type="email" maxlength="255" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="message">추가 내용 <span class="muted">(선택)</span></label>
+          <textarea id="message" name="message" maxlength="500"></textarea>
+        </div>
+        <div class="honeypot" aria-hidden="true"><label>웹사이트<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="checkbox"><input type="checkbox" name="confirmed" required><span>삭제 후 계정과 연결 데이터를 복구할 수 없음을 확인했습니다.</span></label>
+        <button class="submit" type="submit">계정 삭제 요청</button>
+      </form>
+      <div class="result" data-form-result role="status" aria-live="polite"></div>
+    </section>
+    <footer class="meta">웹 요청 정보는 처리 완료 30일 후 삭제합니다. · 엪모북 운영자 · <a href="/support">온라인 문의</a> · <a href="/privacy">개인정보처리방침</a></footer>
+  </main>
+  <script src="/legal/forms.js" defer></script>
+</body>
+</html>

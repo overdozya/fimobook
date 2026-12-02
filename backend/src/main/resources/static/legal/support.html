@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="엪모북 개인정보 문의">
+  <title>개인정보 문의 · 엪모북</title>
+  <link rel="stylesheet" href="/legal/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/">엪모북</a><nav class="topnav"><a href="/privacy">개인정보</a><a href="/account-deletion">계정 삭제</a></nav></header>
+    <p class="eyebrow">PRIVACY CONTACT</p>
+    <h1>개인정보 문의</h1>
+    <p class="lead">엪모북 운영자가 개인정보 열람·정정·처리와 관련한 문의를 접수합니다.</p>
+    <section class="card">
+      <form class="form" data-public-request-form>
+        <input type="hidden" name="requestType" value="PRIVACY_INQUIRY">
+        <div class="field"><label for="contactEmail">연락받을 이메일</label><input id="contactEmail" name="contactEmail" type="email" maxlength="255" autocomplete="email" required></div>
+        <div class="field"><label for="message">문의 내용</label><textarea id="message" name="message" maxlength="500" required></textarea></div>
+        <div class="honeypot" aria-hidden="true"><label>웹사이트<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="submit" type="submit">문의 접수</button>
+      </form>
+      <div class="result" data-form-result role="status" aria-live="polite"></div>
+    </section>
+    <footer class="meta"><a href="/privacy">개인정보처리방침</a></footer>
+  </main>
+  <script src="/legal/forms.js" defer></script>
+</body>
+</html>

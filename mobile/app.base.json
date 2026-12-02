@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "엪모북",
+    "slug": "fimobook",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/fimobook-icon.png",
+    "scheme": "fimobook",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/fimobook-icon.png"
+    },
+    "android": {
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "com.fimobook.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#000000",
+          "image": "./assets/images/fimobook-logo-internal.png",
+          "imageWidth": 180,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-secure-store",
+      "expo-image",
+      "expo-build-properties",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

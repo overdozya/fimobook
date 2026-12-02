@@ -1,0 +1,71 @@
+# Dependencies and generated output
+node_modules/
+.expo/
+.gradle/
+dist/
+dist-*/
+web-build/
+coverage/
+*.tsbuildinfo
+.eslintcache
+*.timestamp-*-*.mjs
+__pycache__/
+*.py[cod]
+
+# Local secrets and signing credentials (examples are versioned)
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+credentials.json
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+
+# Installers, database exports and operational working files
+*.apk
+*.aab
+*.ipa
+*.dump
+*.sql.gz
+/backups/
+/.deploy/
+/data/
+
+# Local-only: operations, internal notes, legacy client and generated game data
+/deploy/
+/docs/local/
+/legacy-web/
+/backend/src/main/resources/data/
+/mobile/eas.json
+AGENTS.md
+
+# Design working files; runtime assets stay tracked
+/mobile/assets/images/*-master-source.png
+/mobile/assets/ui/**/source/
+/mobile/assets/expo.icon/
+/mobile/assets/images/expo-*.png
+/mobile/assets/images/react-logo*.png
+/mobile/assets/images/logo-glow.png
+/mobile/assets/images/tutorial-web.png
+/mobile/assets/images/tabIcons/
+/mobile/assets/images/social/kakao-login-medium-wide.png
+
+# Logs, editor files and local test output
+logs/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

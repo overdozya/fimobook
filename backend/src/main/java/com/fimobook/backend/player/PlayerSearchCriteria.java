@@ -1,0 +1,68 @@
+package com.fimobook.backend.player;
+
+import java.util.List;
+
+public record PlayerSearchCriteria(
+        String name,
+        List<String> positions,
+        List<String> classIds,
+        List<Long> leagueIds,
+        List<Long> teamIds,
+        List<Long> nationIds,
+        String foot,
+        Integer weakFoot,
+        List<Integer> workRateCodes,
+        List<Integer> staminaGrades,
+        List<Integer> skillMovesGrades,
+        List<String> skillMoveNames,
+        List<String> bodyTypes,
+        List<String> skillBoostIds,
+        Boolean tradeable,
+        Integer minOvr,
+        Integer maxOvr,
+        Integer minHeight,
+        Integer maxHeight,
+        Integer minWeight,
+        Integer maxWeight,
+        int priceLevel,
+        Long minPrice,
+        Long maxPrice,
+        List<Long> traitIds,
+        List<String> playStyleIds,
+        String sort,
+        int page,
+        int size) {
+
+    public PlayerSearchCriteria(
+            String name,
+            List<String> positions,
+            List<String> classIds,
+            List<Long> leagueIds,
+            List<Long> teamIds,
+            List<Long> nationIds,
+            String foot,
+            Integer weakFoot,
+            List<Integer> workRateCodes,
+            List<Integer> staminaGrades,
+            List<Integer> skillMovesGrades,
+            Boolean tradeable,
+            Integer minOvr,
+            Integer maxOvr,
+            Integer minHeight,
+            Integer maxHeight,
+            Integer minWeight,
+            Integer maxWeight,
+            int priceLevel,
+            Long minPrice,
+            Long maxPrice,
+            List<Long> traitIds,
+            List<String> playStyleIds,
+            String sort,
+            int page,
+            int size) {
+        this(name, positions, classIds, leagueIds, teamIds, nationIds, foot, weakFoot,
+                workRateCodes, staminaGrades, skillMovesGrades, List.of(), List.of(), List.of(),
+                tradeable, minOvr, maxOvr, minHeight, maxHeight, minWeight, maxWeight,
+                priceLevel, minPrice, maxPrice, traitIds, playStyleIds, sort, page, size);
+    }
+}

@@ -1,0 +1,53 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "channel": "preview",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.example.com",
+        "EXPO_PUBLIC_ADS_ENABLED": "true",
+        "EXPO_PUBLIC_INTERSTITIAL_ADS_ENABLED": "false",
+        "EXPO_PUBLIC_LEGACY_LOGIN_ENABLED": "true",
+        "EXPO_PUBLIC_ADS_TEST_MODE": "true"
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "internal-test": {
+      "extends": "production",
+      "channel": "internal-test",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_ADS_TEST_MODE": "true",
+        "EXPO_PUBLIC_LEGACY_LOGIN_ENABLED": "false"
+      }
+    },
+    "device-test": {
+      "extends": "internal-test",
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "channel": "production",
+      "environment": "production",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.example.com",
+        "EXPO_PUBLIC_ADS_ENABLED": "true",
+        "EXPO_PUBLIC_INTERSTITIAL_ADS_ENABLED": "false",
+        "EXPO_PUBLIC_LEGACY_LOGIN_ENABLED": "false",
+        "EXPO_PUBLIC_ADS_TEST_MODE": "false"
+      },
+      "android": {
+        "buildType": "app-bundle"
+      }
+    }
+  }
+}
